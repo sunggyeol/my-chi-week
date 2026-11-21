@@ -1,0 +1,166 @@
+\documentclass[sigconf,nonacm]{acmart}
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\usepackage{booktabs}
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\title{Technical Report: Sorting CHI Talks into 26 Research Areas}
+\subtitle{My CHI Week, CHI 2027 Digital Experience Competition}
+\author{Sunggyeol Oh}
+\affiliation{\institution{Emory University}\city{Atlanta}\state{Georgia}\country{USA}}
+\email{sunggyeol.oh@emory.edu}
+\date{December 2026}
+
+\begin{abstract}
+My CHI Week suggests talks by research area. The programme feed carries no keywords, so every talk needs an area derived from its text.
+We adopt the 26 meta-themes of CHI-30~\cite{oh2026}, a taxonomy built from 11,847 CHI abstracts (1996-2025), and train
+local classifiers on its labels. On 1,249 CHI~2025 papers held out from training, a blend of nearest neighbours and a linear SVM
+puts one of the paper's labelled areas first for 80.5\% of papers and within its top three for 97.8\% (majority-class baseline: 22.3\%). Each talk is tagged with one to three areas: a second or third tag is kept only when its weight is close enough to the first that, on validation papers, such extra tags are right more than half the time (1.67 tags per paper on test).
+No API is called at run time; the app ships only the resulting labels.
+\end{abstract}
+\maketitle
+
+\section{Task and data}
+The app asks each attendee to choose 3-5 research areas, then ranks talks by how well their areas match.
+Labels come from the CHI-30 database~\cite{oh2026}: an LLM wrote three codes per abstract, the codes were clustered into 921 themes,
+and the themes into 26 meta-themes. A paper therefore carries one to three meta-themes (63\% carry three). We treat the task as
+multi-label and score a prediction as correct when the predicted area is one of the paper's labelled areas.
+Input is the title (counted twice) and the abstract. Only programme items with an abstract (papers, posters, demos and similar) are
+classified; sessions without one, such as many workshops and meet-ups, receive an area by hand or none.
+
+\section{Approaches}
+\begin{itemize}
+\item \textbf{Hand lexicons (first prototype).} Twelve hand-made topics, each with a list of word stems, matched against session names,
+titles and abstracts; a paper inherited its session's topic. It had no labelled ground truth and was replaced.
+\item \textbf{Linear models} on TF-IDF of words and word pairs (sublinear term frequency, L2 norm): multinomial logistic regression,
+linear SVM, ridge, complement and multinomial naive Bayes, and SGD with modified Huber loss. Soft labels (a paper's codes spread over
+its areas) were used as weighted copies of each paper.
+\item \textbf{Character n-grams} (3-5) added to the word features.
+\item \textbf{$k$-nearest neighbours}: cosine similarity on the same TF-IDF vectors; a paper's area scores are its $k$ most similar
+training papers' label shares, weighted by squared similarity.
+\item \textbf{Blends} of standardised scores from two or three of the above.
+\item \textbf{Extra training text}: the 921 theme names and definitions, each labelled with its meta-theme.
+\end{itemize}
+
+\section{Deployed model}
+\paragraph{Features} Text is lower-cased and split into words (a letter followed by letters or digits); 49 function words are dropped,
+and each remaining word and each pair of neighbouring words is a term. Title terms are counted twice. A document $d$ becomes a
+vector $x_d$ over the vocabulary $V$ (terms in at least 2 and at most half of the training documents):
+\[ x_{d,t} = \bigl(1+\ln \mathrm{tf}_{d,t}\bigr)\,\mathrm{idf}_t,\qquad \mathrm{idf}_t = \ln\frac{1+N}{1+\mathrm{df}_t}+1, \]
+then $x_d$ is scaled to unit length. Rare, specific terms (\emph{vibrotactile}, \emph{phishing}) thus outweigh common ones (\emph{users}).
+
+\paragraph{Labels} Paper $i$ has a label vector $y_i\in[0,1]^{26}$: the share of its CHI-30 codes in each area (e.g.\ two codes in
+one area and one in another give $\tfrac23,\tfrac13$). Training documents are the papers plus the 921 theme definitions.
+
+\paragraph{Nearest neighbours} For a new document $q$, cosine similarity to training paper $i$ is $s_i = x_q\cdot x_i$. With
+$N_k(q)$ the $k=30$ most similar papers, area $a$ scores
+\[ u_a(q) = \sum_{i\in N_k(q)} s_i^2\, y_{i,a}. \]
+Squaring lets the closest neighbours dominate.
+
+\paragraph{Linear SVM} One-vs-rest linear SVMs ($C=0.3$) learn a weight per term and area, $v_a(q)=w_a\cdot x_q+b_a$.
+Soft labels enter as weighted copies: paper $i$ appears once per area $a$ with $y_{i,a}>0$, with sample weight $y_{i,a}$.
+
+\paragraph{Blend and tags} Both score vectors are standardised across the 26 areas ($z(\cdot)$: subtract the mean, divide by the
+standard deviation), so neither dominates by scale, and added with equal weight:
+\[ f(q) = z\bigl(u(q)\bigr) + z\bigl(v(q)\bigr). \]
+The three highest areas $a_1,a_2,a_3$ get weights\[ p_j = \frac{e^{f_{a_j}(q)}}{\sum_{l=1}^{3} e^{f_{a_l}(q)}},\qquad j=1,2,3. \]
+The talk is tagged with $a_1$, and with $a_2$ and $a_3$ when $p_j \ge \tau\,p_1$.
+
+\paragraph{Sessions and matching} A session's areas are the sums of its items' weights; its label is the largest. A talk's fit to a
+user's chosen areas is $1$, $0.5$ or $0.25$ when the best chosen area is its first, second or third, and the ranking score is
+$3\times\text{fit}$ plus one point per user keyword found in the title (at most three).
+
+\paragraph{Fallback} Items absent from the precomputed file use $z(v(q))$ alone, with weights quantised to 8 bits.
+
+\section{Protocol}
+Model families and settings were compared on CHI~2024 papers ($n=1{,}057$) with training on 1996-2023. The chosen model was
+then trained on 1996-2024 and tested once on CHI~2025 ($n=1{,}249$). The test set played no part in any choice.
+We report top-$k$ hit rates: the share of papers with a labelled area among the first $k$ predictions.
+
+\section{Results}
+Table~\ref{tab:val} summarises the validation comparison. Linear models plateau at 75-77\% top-1. Neighbours do better
+(81\%), because papers on the same topic share vocabulary and, in CHI-30, codes. Blending neighbours with an SVM costs little
+at top-1 and gives the best top-3. Character n-grams, larger vocabularies, more epochs and hard labels did not help.
+
+\begin{table}[t]
+\caption{Validation on CHI 2024 papers (top-$k$ hit rate, \%). The blend weights both parts equally.}
+\label{tab:val}
+\begin{tabular}{lrrr}
+\toprule
+Model & Top-1 & Top-2 & Top-3\\
+\midrule
+Majority class & 18.6 & - & -\\
+Logistic regression & 75.4 & 90.8 & 95.3\\
+Complement naive Bayes & 75.1 & 89.4 & 94.9\\
+Ridge classifier & 76.3 & 90.5 & 95.7\\
+Linear SVM & 76.6 & 91.0 & 95.7\\
+$k$NN, $k=60$ & 81.0 & 93.1 & 96.5\\
+$k$NN ($k{=}30$) + SVM & 81.0 & 93.5 & 97.5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Test on held-out CHI 2025 papers ($n=1{,}249$, \%).}
+\label{tab:test}
+\begin{tabular}{lrrr}
+\toprule
+Model & Top-1 & Top-2 & Top-3\\
+\midrule
+Majority class & 22.3 & - & -\\
+Linear SVM alone (fallback) & 79.9 & 92.5 & 97.0\\
+$k$NN + SVM (deployed) & \textbf{80.5} & \textbf{93.3} & \textbf{97.8}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The chosen blend ($k=30$, SVM $C=0.3$, equal weight) reaches 80.5\% top-1 and 97.8\% top-3 on the test set
+(Table~\ref{tab:test}). With 26 overlapping areas, papers that legitimately span two or three of them, and labels that are
+themselves LLM output, top-1 accuracy near 95\% is not a realistic target for any text classifier; top-3 is. The app is built
+around that: a talk carries several tags, and matches when a chosen area is its first (weight 1), second (0.5) or third (0.25) tag.
+
+\paragraph{How many tags} Always showing three tags finds more true areas but makes 42\% of the extra tags wrong; one tag is
+precise but misses most second areas (test papers carry 2.6 labelled areas on average). We pick the smallest $\tau$ on a grid of
+0 to 1 (step 0.05) for which extra tags are right at least half the time on 2024 validation papers: $\tau=0.05$.
+Table~\ref{tab:tags} reports the CHI 2025 test. In the CHI 2026 programme, 52\% of items get one tag, 24\% two and 24\% three.
+
+\begin{table}[t]
+\caption{Tag sets on CHI 2025 test papers. Precision and recall per paper against its labelled areas, averaged.}
+\label{tab:tags}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & Tags & Prec. & Recall & Extra right\\
+\midrule
+Top area only & 1.00 & 80.5 & 33.0 & -\\
+Always three & 3.00 & 54.8 & 64.5 & 42.0\\
+$p_j \ge 0.05\,p_1$ (deployed) & 1.67 & 76.6 & 46.3 & 53.3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Deployment}
+Classification runs offline. A Python script selects and trains the model and writes, per programme edition, a file of item~$\rightarrow$
+one to three areas. The app's data job reads that file; items missing from it (for example a paper added during the conference) are
+classified in the data job by the linear SVM alone, exported as quantised weights. The browser receives only area labels, never the
+model or the CHI-30 abstracts, and the ranking runs on the device, in line with the app's no-personal-data design.
+A session's area is the sum of its items' area weights.
+On the CHI~2026 programme, 2,780 items have an abstract; the commonest session areas are Human-AI Interaction,
+Social Computing and Design Methods and Practice.
+
+\section{Limitations}
+Abstract-only input misses what full texts say. A session's single area can surprise even when each talk is right: ``Reflecting on Haptics'' comes out as
+Accessibility because three of its seven papers concern accessibility (e.g.\ Deaf and hard-of-hearing users). The taxonomy reflects 1996-2025 and may lag emerging topics.
+Model families were compared once each, without repeated resampling.
+
+\section{Plan if accepted}
+For the final version we will apply the original CHI-30 method~\cite{oh2026} to the CHI~2027 programme instead of approximating it:
+LLM coding of each abstract with the refined prompt, embedding of the codes, and assignment to the 921 themes and 26 meta-themes by
+density clustering and cosine similarity, with confidence levels. This runs once per programme revision in the data job, so the
+app and its privacy model stay unchanged; the classifier described here remains as the fallback for late additions.
+
+\begin{thebibliography}{1}
+\bibitem{oh2026} Sunggyeol Oh, Andrew Katz, and Scott McCrickard. 2026. Visualizing 30 Years of CHI Research with Generative AI.
+In \emph{Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA '26)}. ACM.
+\url{https://doi.org/10.1145/3772363.3798338}
+\end{thebibliography}
+\end{document}

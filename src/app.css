@@ -1,0 +1,247 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@fontsource-variable/inter';
+@import './lib/styles/tokens.css';
+
+/* Map tokens into Tailwind so utilities use them. Colours are defined ONLY in tokens.css. */
+@theme inline {
+  --color-*: initial;
+  --color-surface-0: var(--surface-0);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-ink-1: var(--ink-1);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-topic-1: var(--topic-1);
+  --color-topic-2: var(--topic-2);
+  --color-topic-3: var(--topic-3);
+  --color-topic-other: var(--topic-other);
+  --color-focus: var(--focus);
+  --color-danger: var(--danger);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-gold-strong: var(--brand-gold-strong);
+  --color-on-gold: var(--on-gold);
+  --color-brand-ink: var(--brand-ink);
+  --color-on-brand: var(--on-brand);
+  --color-on-brand-2: var(--on-brand-2);
+  --color-transparent: transparent;
+  /* shadcn-svelte names, pointed at our tokens */
+  --color-background: var(--surface-1);
+  --color-foreground: var(--ink-1);
+  --color-primary: var(--ink-1);
+  --color-primary-foreground: var(--surface-1);
+  --color-secondary: var(--surface-2);
+  --color-secondary-foreground: var(--ink-1);
+  --color-muted: var(--surface-2);
+  --color-muted-foreground: var(--ink-2);
+  --color-accent: var(--surface-2);
+  --color-accent-foreground: var(--ink-1);
+  --color-popover: var(--surface-1);
+  --color-popover-foreground: var(--ink-1);
+  --color-card: var(--surface-1);
+  --color-card-foreground: var(--ink-1);
+  --color-input: var(--border);
+  --color-ring: var(--focus);
+  --color-destructive: var(--danger);
+  --color-overlay: rgb(0 0 0 / 0.45);
+
+  --font-sans: var(--font-sans);
+  --text-*: initial;
+  --text-xs: var(--text-xs); --text-xs--line-height: var(--text-xs--line-height); --text-xs--font-weight: 500;
+  --text-sm: var(--text-sm); --text-sm--line-height: var(--text-sm--line-height);
+  --text-md: var(--text-md); --text-md--line-height: var(--text-md--line-height);
+  --text-lg: var(--text-lg); --text-lg--line-height: var(--text-lg--line-height); --text-lg--font-weight: 600;
+  --text-xl: var(--text-xl); --text-xl--line-height: var(--text-xl--line-height); --text-xl--font-weight: 700;
+  --text-2xl: var(--text-2xl); --text-2xl--line-height: var(--text-2xl--line-height); --text-2xl--font-weight: 700;
+  --radius-*: initial;
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-md);
+  --radius-full: var(--radius-pill);
+  --shadow-*: initial;
+  --shadow-float: var(--shadow-float);
+  --ease-out: var(--ease);
+  --default-transition-duration: var(--duration);
+  --default-transition-timing-function: var(--ease);
+}
+
+@layer base {
+  html { font-family: var(--font-sans); font-size: var(--text-md); line-height: var(--text-md--line-height); background: var(--surface-0); color: var(--ink-1); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-height: 100dvh; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  button, a, input, textarea, select, summary { -webkit-tap-highlight-color: transparent; }
+  button:not(:disabled), summary { cursor: pointer; }
+  ::placeholder { color: var(--ink-3); }
+  h1, h2, h3, h4 { margin: 0; }
+  p { margin: 0; }
+  .tabular, time { font-variant-numeric: tabular-nums; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-property: opacity !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
+/* Screen-reader-only text */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- Shared components (DESIGN.md §Components). Token values only. ---- */
+@layer components {
+  .btn, .btn-primary, .btn-secondary, .btn-ghost, .btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--target); min-width: var(--target);
+    padding: 0 var(--space-4); border-radius: var(--radius-sm); font: inherit; font-size: var(--text-sm); line-height: var(--text-sm--line-height); font-weight: 600;
+    border: 1px solid transparent; transition: background-color var(--duration) var(--ease), border-color var(--duration) var(--ease), opacity var(--duration) var(--ease); text-decoration: none; }
+  :is(.btn, .btn-primary, .btn-secondary, .btn-ghost, .btn-danger):disabled { opacity: .4; cursor: not-allowed; }
+  .btn-secondary:disabled { border-style: dashed; color: var(--ink-2); }
+  .btn-primary { background: var(--ink-1); color: var(--surface-1); }
+  .btn-primary:not(:disabled):hover { opacity: .88; }
+  .btn-primary:not(:disabled):active { opacity: .76; }
+  .btn-secondary { background: transparent; color: var(--ink-1); border-color: var(--border); }
+  .btn-secondary:not(:disabled):hover { background: var(--surface-2); }
+  .btn-secondary:not(:disabled):active, .btn-secondary[aria-pressed='true'] { background: var(--surface-2); border-color: var(--ink-1); }
+  .btn-ghost { background: transparent; color: var(--ink-1); padding: 0 var(--space-3); }
+  .btn-ghost:not(:disabled):hover { background: var(--surface-2); }
+  .btn-ghost:not(:disabled):active, .btn-ghost[aria-pressed='true'] { background: var(--surface-2); }
+  /* At most one per screen: that screen's single most important action. */
+  .btn-gold { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--target); padding: 0 var(--space-4); border-radius: var(--radius-sm);
+    font: inherit; font-size: var(--text-sm); font-weight: 600; border: 0; background: var(--brand-gold); color: var(--on-gold); transition: background-color var(--duration) var(--ease); }
+  .btn-gold:not(:disabled):hover, .btn-gold:not(:disabled):active { background: var(--brand-gold-strong); }
+  .btn-gold:disabled { opacity: .4; cursor: not-allowed; }
+  /* Rail navigation: the current page is a navy row with white text (9.7:1); others are plain ink rows. */
+  .nav-item { color: var(--ink-2); font-weight: 500; }
+  .nav-item[aria-current='page'], .nav-item[aria-current='page']:not(:disabled):hover { background: var(--brand-ink); color: var(--on-brand); font-weight: 600; }
+  .btn-danger { background: var(--danger); color: var(--on-brand); border-color: var(--danger); } /* only as the second step of a confirm */
+
+  /* Interest chip: off = outline; on = ink fill + check icon (never colour alone) */
+  .chip { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--target); padding: 0 var(--space-4); border-radius: var(--radius-pill);
+    border: 1px solid var(--border); background: transparent; color: var(--ink-1); font: inherit; font-size: var(--text-sm); font-weight: 500; transition: background-color var(--duration) var(--ease); }
+  .chip:not(:disabled):not([aria-pressed='true']):hover { background: var(--surface-2); }
+  .chip[aria-pressed='true'] { background: var(--ink-1); color: var(--surface-1); border-color: var(--ink-1); }
+  .chip:disabled { opacity: .4; cursor: not-allowed; }
+
+  /* Segmented control for view switches */
+  .seg { display: inline-flex; gap: var(--space-1); padding: var(--space-1); background: var(--surface-2); border-radius: var(--radius-md); max-width: 100%; }
+  .seg-fill { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
+  .seg.seg-fill > button { padding: 0 var(--space-1); min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+  .seg > button { min-height: 36px; padding: 0 var(--space-3); border-radius: var(--radius-sm); border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: var(--text-sm); font-weight: 500; white-space: nowrap; position: relative; }
+  .seg > button::after { content: ''; position: absolute; inset: -4px 0; } /* 44px hit area */
+  .seg > button[aria-pressed='true'] { background: var(--surface-1); color: var(--ink-1); box-shadow: 0 0 0 1px var(--border); }
+
+  .badge { display: inline-flex; align-items: center; gap: var(--space-1); padding: 2px var(--space-2); border-radius: var(--radius-pill); background: var(--surface-2); color: var(--ink-1);
+    font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; white-space: nowrap; }
+  .bg-surface-2 .badge { background: var(--surface-1); } /* badges stay visible on grey panels */
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: var(--radius-pill); flex: none; }
+  .dot-1 { background: var(--topic-1); } .dot-2 { background: var(--topic-2); } .dot-3 { background: var(--topic-3); } .dot-other { background: var(--topic-other); }
+  .fill-1 { background: var(--topic-1); } .fill-2 { background: var(--topic-2); } .fill-3 { background: var(--topic-3); } .fill-other { background: var(--topic-other); }
+
+  .field { display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--text-sm); font-weight: 600; color: var(--ink-1); }
+  .input { font: inherit; font-size: var(--text-md); font-weight: 400; min-height: var(--target); padding: var(--space-2) var(--space-3); border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface-1); color: var(--ink-1); width: 100%; }
+  .panel { background: var(--surface-1); border-radius: var(--radius-md); padding: var(--space-6); }
+  .eyebrow { font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em; }
+  .meta { font-size: var(--text-sm); line-height: var(--text-sm--line-height); color: var(--ink-2); }
+  .link { color: var(--ink-1); text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; padding: 0; font: inherit; }
+
+  /* Week grid cell */
+  .cell { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-1); width: 100%; min-height: 72px; padding: var(--space-2);
+    border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-1); color: var(--ink-1); text-align: left; font: inherit; }
+  .cell-time { font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .cell-picked { border-color: transparent; }
+  .cell-picked .cell-time { background: var(--surface-1); align-self: flex-start; padding: 0 var(--space-1); border-radius: 4px; color: var(--ink-1); }
+  .cell-label { background: var(--surface-1); color: var(--ink-1); border-radius: 4px; padding: 2px var(--space-1); font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 500;
+    display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .cell-rest { border-style: dashed; border-color: var(--ink-3); }
+  .cell-empty .cell-label, .cell-rest .cell-label { background: transparent; color: var(--ink-2); padding: 0; }
+  .cell-selected { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .clash-pill { position: absolute; top: var(--space-1); right: var(--space-1); background: var(--ink-1); color: var(--surface-1); border-radius: var(--radius-pill);
+    font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 600; padding: 0 6px; font-variant-numeric: tabular-nums; }
+}
+
+/* ---- EventCalendar, fully re-skinned with tokens (DESIGN.md: events never use gold) ---- */
+.mcw-calendar .ec {
+  --ec-bg-color: var(--surface-1);
+  --ec-text-color: var(--ink-1);
+  --ec-border-color: var(--border);
+  --ec-today-bg-color: transparent;
+  --ec-day-bg-color: var(--surface-1);
+  --ec-event-bg-color: transparent;
+  --ec-event-text-color: var(--ink-1);
+  --ec-bg-event-color: var(--surface-2);
+  --ec-bg-event-opacity: 1;
+  --ec-highlight-color: var(--surface-2);
+  --ec-now-indicator-color: var(--ink-1);
+  --ec-button-bg-color: transparent; --ec-button-border-color: var(--border); --ec-button-text-color: var(--ink-1);
+  --ec-button-active-bg-color: var(--ink-1); --ec-button-active-border-color: var(--ink-1); --ec-button-active-text-color: var(--surface-1);
+  --ec-popup-bg-color: var(--surface-1);
+  font-family: var(--font-sans); font-size: var(--text-sm); border-radius: var(--radius-md); background: var(--surface-1); overflow: hidden;
+}
+.mcw-calendar .ec-toolbar { display: none; }
+.mcw-calendar .ec-header, .mcw-calendar .ec-col-head { font-size: var(--text-xs); font-weight: 500; color: var(--ink-2); }
+.mcw-calendar .ec-sidebar, .mcw-calendar .ec-time { font-size: var(--text-xs); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.mcw-calendar .ec-event { box-shadow: none; padding: 0; border-radius: var(--radius-sm); }
+.mcw-calendar .ec-event:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.mcw-calendar .ec-bg-event.mcw-break { background: var(--surface-2); opacity: 1; display: grid; place-items: center; }
+.mcw-break-label { display: block; width: 100%; text-align: center; font-size: var(--text-xs); line-height: var(--text-xs--line-height); color: var(--ink-2); }
+.mcw-ev-inner { position: relative; display: flex; flex-direction: column; height: 100%; width: 100%; padding: 4px; border-radius: var(--radius-sm); overflow: hidden; }
+/* The label fills the block; the topic colour is a 4px frame around it (colour = topic, text stays readable). */
+.mcw-plate { display: flex; flex-direction: column; gap: 2px; flex: 1; min-height: 0; overflow: hidden; padding: var(--space-1) var(--space-2); border-radius: 4px; background: var(--surface-1); color: var(--ink-1); min-width: 0; }
+.mcw-time { font-size: var(--text-xs); line-height: var(--text-xs--line-height); color: var(--ink-2); }
+.mcw-title { font-size: var(--text-xs); line-height: var(--text-xs--line-height); font-weight: 600; display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.mcw-room { font-size: var(--text-xs); line-height: var(--text-xs--line-height); color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mcw-calendar .mcw-empty .mcw-ev-inner { border: 1px solid var(--border); background: var(--surface-1); }
+.mcw-calendar .mcw-empty .mcw-title { color: var(--ink-2); font-weight: 500; -webkit-line-clamp: 4; line-clamp: 4; }
+.mcw-calendar .mcw-rest .mcw-ev-inner { border: 2px dashed var(--ink-3); background: transparent; }
+.mcw-calendar .mcw-rest .mcw-plate, .mcw-calendar .mcw-empty .mcw-plate { background: transparent; }
+/* An added plenary or keynote has no topic colour: it takes the "selected" navy (white text, 9.7:1), never break grey. */
+.mcw-calendar .mcw-fixed .mcw-ev-inner { background: var(--brand-ink); }
+.mcw-calendar .mcw-fixed .mcw-plate { background: transparent; flex-direction: column; color: var(--on-brand); }
+.mcw-calendar .mcw-fixed .mcw-room, .mcw-calendar .mcw-fixed .mcw-time { color: var(--on-brand-2); }
+.mcw-calendar .ec-event .clash-pill { top: auto; bottom: 6px; right: 6px; }
+.mcw-calendar .mcw-has-clash .mcw-plate { padding-bottom: 20px; }
+/* Fit: phone week = 5 columns in 358px, narrow time axis, no horizontal scroll */
+.mcw-calendar .ec { --ec-sidebar-width: 44px; --ec-event-col-gap: 0px; }
+/* Tiles sit inside their grid cell with the same 2px gutter on every side, so edges line up with the hour lines. */
+.mcw-calendar .ec-event:not(.ec-bg-event) .mcw-ev-inner { margin: 2px; height: calc(100% - 4px); width: calc(100% - 4px); }
+.mcw-narrow.mcw-week .ec { --ec-sidebar-width: 28px; }
+.mcw-narrow.mcw-week .ec-sidebar, .mcw-narrow.mcw-week .ec-time { font-size: 10px; }
+.mcw-calendar .ec-body, .mcw-calendar .ec-main { overflow-x: hidden; }
+.mcw-narrow.mcw-week .mcw-ev-inner { padding: 2px; }
+.mcw-narrow.mcw-week .mcw-plate { padding: 1px 2px; }
+.mcw-narrow.mcw-week .mcw-title { -webkit-line-clamp: 6; line-clamp: 6; hyphens: auto; overflow-wrap: break-word; }
+/* Narrow week: the label plate fills the block (more lines), the topic colour shows as a band along the bottom */
+.mcw-narrow.mcw-week .mcw-ev-inner { padding: 3px; }
+.mcw-narrow.mcw-week .mcw-plate { align-self: stretch; flex: 1; min-height: 0; overflow: hidden; }
+.mcw-narrow.mcw-week .clash-pill { position: absolute; top: auto; bottom: 4px; right: 4px; }
+.mcw-narrow.mcw-week .mcw-has-clash .mcw-plate { padding-bottom: 18px; }
+.mcw-narrow.mcw-week .mcw-room { display: none; }
+.mcw-narrow.mcw-week .clash-pill { padding: 0 4px; }
+.mcw-wide .mcw-title { -webkit-line-clamp: 4; line-clamp: 4; }
+.mcw-day .mcw-title { display: block; -webkit-line-clamp: unset; line-clamp: unset; font-size: var(--text-sm); line-height: var(--text-sm--line-height); }
+.mcw-day .mcw-room { white-space: normal; }
+
+.mcw-day .ec-header { display: none; } /* the day is already named by the strip above */
+
+/* Calendar look (reference: Notion Calendar, Fantastical, Google Calendar's soft tiles):
+   picked = a soft tint of the topic colour with ink text, no outlines; added plenaries = a soft navy tint;
+   open slots = a quiet dashed outline that only darkens on hover; breaks = plain text on the grid, no band. */
+.mcw-calendar .mcw-ev-inner { padding: 0; border-radius: 8px; transition: background-color var(--duration) var(--ease); }
+.mcw-calendar .mcw-plate { background: transparent; padding: 6px 8px; gap: 2px; }
+.mcw-calendar .mcw-ev-inner.fill-1 { --c: var(--topic-1); } .mcw-calendar .mcw-ev-inner.fill-2 { --c: var(--topic-2); }
+.mcw-calendar .mcw-ev-inner.fill-3 { --c: var(--topic-3); } .mcw-calendar .mcw-ev-inner.fill-other { --c: var(--topic-other); }
+.mcw-calendar .mcw-ev-inner[class*='fill-'] { background: color-mix(in srgb, var(--c) 16%, var(--surface-1)); }
+.mcw-calendar .mcw-ev-inner[class*='fill-'] .mcw-title::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 999px; background: var(--c); vertical-align: 1px; }
+.mcw-calendar .ec-event:hover .mcw-ev-inner[class*='fill-'] { background: color-mix(in srgb, var(--c) 26%, var(--surface-1)); }
+.mcw-calendar .mcw-fixed .mcw-ev-inner { background: color-mix(in srgb, var(--brand-ink) 12%, var(--surface-1)); }
+.mcw-calendar .mcw-fixed .mcw-plate, .mcw-calendar .mcw-fixed .mcw-title { color: var(--brand-ink); }
+.mcw-calendar .mcw-fixed .mcw-room, .mcw-calendar .mcw-fixed .mcw-time { color: var(--ink-2); }
+.mcw-calendar .ec-event:hover .mcw-fixed .mcw-ev-inner, .mcw-calendar .mcw-fixed:hover .mcw-ev-inner { background: color-mix(in srgb, var(--brand-ink) 20%, var(--surface-1)); }
+.mcw-calendar .mcw-empty .mcw-ev-inner { border: 1px dashed var(--border); background: transparent; }
+.mcw-calendar .mcw-empty .mcw-plate { flex-direction: row; align-items: flex-start; flex-wrap: wrap; gap: 4px; color: var(--ink-3); flex: 0 0 auto; }
+.mcw-calendar .mcw-empty .mcw-title { color: var(--ink-2); font-weight: 500; }
+.mcw-calendar .mcw-empty:hover .mcw-ev-inner { border-style: solid; border-color: var(--ink-3); background: var(--surface-1); }
+.mcw-calendar .mcw-title { font-weight: 600; letter-spacing: -0.005em; }
+.mcw-calendar .ec-bg-event.mcw-break { background: transparent; }
+.mcw-calendar .mcw-break-label { color: var(--ink-2); font-style: normal; letter-spacing: 0.02em; }
+/* The room must always show: it never shrinks, and the title gives up lines first. */
+.mcw-calendar .mcw-room { flex: none; }
+.mcw-calendar .mcw-title { flex: 0 1 auto; min-height: 0; -webkit-line-clamp: 3; line-clamp: 3; }
+.mcw-calendar.mcw-day .mcw-title { -webkit-line-clamp: 4; line-clamp: 4; }

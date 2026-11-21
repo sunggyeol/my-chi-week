@@ -1,0 +1,556 @@
+# Programme data © ACM CHI 2027, licensed under CC BY-NC-SA 4.0. Review: set a theme id per session in data/themes/overrides.json under "sandbox".
+sessionId,category,theme,score,runnerUp,runnerUpScore,margin,overridden,name
+196295,demos,vis,0.271,intelligent,0.262,0.01,,Late-breaking Work: Data and Visualization
+196300,demos,vis,0.271,intelligent,0.262,0.01,,Late-breaking Work: Data and Visualization
+191330,demos,learning,0.208,design,0.172,0.036,,Student Game Competition
+194792,demos,haptic,0.211,creative,0.167,0.044,,Interactivity
+194793,demos,haptic,0.211,creative,0.167,0.044,,Interactivity
+194794,demos,haptic,0.211,creative,0.167,0.044,,Interactivity
+194795,demos,haptic,0.211,creative,0.167,0.044,,Interactivity
+194796,demos,haptic,0.211,creative,0.167,0.044,,Interactivity
+196306,demos,social,0.214,ai,0.169,0.045,,Late-breaking Work: Culture and Society
+196313,demos,social,0.214,ai,0.169,0.045,,Late-breaking Work: Culture and Society
+196292,demos,social,0.22,access,0.162,0.057,,Late-breaking Work: User Experience and Accessibility
+196310,demos,design,0.273,ai,0.211,0.063,,Late-breaking Work: Sustainability
+196318,demos,design,0.273,ai,0.211,0.063,,Late-breaking Work: Sustainability
+191331,demos,design,0.26,health,0.189,0.071,,Student Design Competition Session 2
+194984,demos,design,0.26,health,0.189,0.071,,Student Design Competition Session 1
+195265,demos,cscw,0.186,design,0.104,0.082,,Late-breaking Work: Collaboration and Cooperation
+196457,demos,cscw,0.186,design,0.104,0.082,,Late-breaking Work: Collaboration and Cooperation
+194986,demos,design,0.236,social,0.153,0.083,,Video Showcase 2
+191326,demos,ai,0.248,input,0.15,0.098,,Student Research Competition Session 1
+194985,demos,ai,0.248,input,0.15,0.098,,Student Research Competition Session 2
+196283,demos,creative,0.339,ai,0.241,0.098,,Late-breaking Work: Design and Creativity
+196459,demos,creative,0.339,ai,0.241,0.098,,Late-breaking Work: Design and Creativity
+196285,demos,ucd,0.248,design,0.136,0.112,,Late-breaking Work: Methods and User Experiences
+196462,demos,ucd,0.248,design,0.136,0.112,,Late-breaking Work: Methods and User Experiences
+195267,demos,vr,0.32,ar,0.198,0.122,,"Late-breaking Work: Augmented, Virtual, and Mixed Reality"
+195268,demos,vr,0.32,ar,0.198,0.122,,"Late-breaking Work: Augmented, Virtual, and Mixed Reality"
+196294,demos,ai,0.37,cognition,0.248,0.122,,Late-breaking Work: Cognition and Emotion
+196299,demos,ai,0.37,cognition,0.248,0.122,,Late-breaking Work: Cognition and Emotion
+196289,demos,health,0.304,sensing,0.175,0.128,,Late-breaking Work: Health and Well-being
+196309,demos,hcc,0.28,embodied,0.143,0.137,,Late-breaking Work: Humans and Robots
+196317,demos,hcc,0.28,embodied,0.143,0.137,,Late-breaking Work: Humans and Robots
+196291,demos,ai,0.291,vr,0.127,0.164,,Late-breaking Work: Learning and Education
+194987,demos,embodied,0.372,physical,0.207,0.165,,Video Showcase 1
+196288,demos,vr,0.404,ar,0.19,0.213,,"Late-breaking Work: Augmented, Virtual, and Mixed Reality"
+196301,demos,learning,0.344,ai,0.124,0.22,,Late-breaking Work: Games and Gamification
+196460,demos,learning,0.344,ai,0.124,0.22,,Late-breaking Work: Games and Gamification
+196298,demos,ai,0.368,input,0.132,0.236,,Late-breaking Work: Multimodal Interaction
+196304,demos,ai,0.368,input,0.132,0.236,,Late-breaking Work: Multimodal Interaction
+196293,demos,vis,0.409,creative,0.156,0.253,,Late-breaking Work: Visualization and Interaction Techniques
+196282,demos,ai,0.469,health,0.213,0.256,,Late-breaking Work: Conversational Interaction
+196458,demos,ai,0.469,health,0.213,0.256,,Late-breaking Work: Conversational Interaction
+196281,demos,ai,0.498,creative,0.189,0.309,,Late-breaking Work: AI for Design and Interaction
+196456,demos,ai,0.498,creative,0.189,0.309,,Late-breaking Work: AI for Design and Interaction
+195266,demos,access,0.504,equity,0.096,0.409,,Late-breaking Work: Accessibility and Inclusion
+195269,demos,access,0.504,equity,0.096,0.409,,Late-breaking Work: Accessibility and Inclusion
+196284,demos,ai,0.509,methods,0.062,0.447,,Late-breaking Work: Learning and Education
+196461,demos,ai,0.509,methods,0.062,0.447,,Late-breaking Work: Learning and Education
+196307,demos,health,0.623,ai,0.121,0.502,,Late-breaking Work: Health and Well-being
+196314,demos,health,0.623,ai,0.121,0.502,,Late-breaking Work: Health and Well-being
+196297,demos,creative,0.627,physical,0.121,0.506,,Late-breaking Work: Material and Fabrication
+196303,demos,creative,0.627,physical,0.121,0.506,,Late-breaking Work: Material and Fabrication
+196305,demos,ai,0.638,intelligent,0.102,0.535,,Late-breaking Work: AI Ethics and Trusts
+196312,demos,ai,0.638,intelligent,0.102,0.535,,Late-breaking Work: AI Ethics and Trusts
+196296,demos,haptic,0.608,embodied,0.061,0.547,,Late-breaking Work: Haptics and Sensory
+196302,demos,haptic,0.608,embodied,0.061,0.547,,Late-breaking Work: Haptics and Sensory
+196286,demos,privacy,0.711,social,0.131,0.58,,"Late-breaking Work: Privacy, Security, and Trust"
+196463,demos,privacy,0.711,social,0.131,0.58,,"Late-breaking Work: Privacy, Security, and Trust"
+196290,demos,ai,0.657,social,0.064,0.593,,Late-breaking Work: Human with AI
+196287,demos,social,0.755,ai,0.152,0.603,,Late-breaking Work: Social and Online Behavior
+196464,demos,social,0.755,ai,0.152,0.603,,Late-breaking Work: Social and Online Behavior
+196308,demos,ai,0.764,intelligent,0.079,0.685,,Late-breaking Work: Human-AI Collaboration
+196315,demos,ai,0.764,intelligent,0.079,0.685,,Late-breaking Work: Human-AI Collaboration
+191369,meetups,methods,0.379,ai,0.342,0.037,,Unanticipated Lessons from Communities: Navigating Society-CenteredResearch in the AI Era
+191370,meetups,methods,0.52,sensing,0.279,0.241,,Wearable Bio-HCI: Challenges & Opportunities
+191359,meetups,creative,0.682,methods,0.174,0.508,,"Anime SIG: Researching Japanese Animation From Technical, Cultural, and Industrial Perspectives"
+191366,meetups,sensing,0.765,methods,0.218,0.547,,SIG PhysioCHI: Human-Centered Physiological Computing in Practice
+191365,meetups,ucd,0.785,design,0.203,0.582,,Global and Transdisciplinary Perspectives on Dark Patterns and Deceptive Design Practice
+191364,meetups,cognition,0.813,design,0.164,0.649,,Designing for Neurodiversity in Academia: Addressing Challenges and Opportunities in Human-Computer Interaction
+191368,meetups,methods,0.881,design,0.062,0.819,,Transnational lgbTq+ SIG
+191363,meetups,design,0.947,methods,0.052,0.895,,Conducting Ethical Research on Emerging Technologies for Children
+191362,meetups,design,0.952,,0,0.952,,Co-Creating Equity Initiatives: Community Accountability and Volunteer Training for Safer Conferences
+191360,meetups,health,0.997,,0,0.997,,"Beyond Culture: Centering Power, Reciprocity, and Justice in HCI and Mental Health Research"
+191367,meetups,ai,0.999,,0,0.999,,"Transforming Human-AI Collaboration using ""Large Whatever Models"" (LWMs)"
+191361,meetups,ai,1,,0,1,,Bidirectional Human-AI Alignment: Emerging Challenges and Opportunities
+195276,other,,0,,0,0,,Conference Reception
+189844,other,,0,,0,0,,SIGCHI Town Hall
+189845,other,,0,,0,0,,SIGCHI Chapters & Regions Meet-up
+189846,other,,0,,0,0,,SIGCHI Conferences Meet-up
+189848,other,,0,,0,0,,"SIGCHI Panel: HCI in a Changing World: Communities, Conferences, and Contingencies"
+189850,other,,0,,0,0,,Global Plaza
+195270,other,,0,,0,0,,Japanese-Inspired Yoga
+195273,other,,0,,0,0,,Zen Meditation
+195274,other,,0,,0,0,,Japanese Tea Ceremony
+197084,other,,0,,0,0,,Global Plaza
+197085,other,,0,,0,0,,Global Plaza
+197087,other,,0,,0,0,,Zen Meditation
+197088,other,,0,,0,0,,Zen Meditation
+197089,other,,0,,0,0,,Zen Meditation
+197090,other,,0,,0,0,,Zen Meditation
+197091,other,,0,,0,0,,Zen Meditation
+197092,other,,0,,0,0,,Zen Meditation
+197093,other,,0,,0,0,,Japanese-Inspired Yoga
+197094,other,,0,,0,0,,Japanese-Inspired Yoga
+197095,other,,0,,0,0,,Japanese-Inspired Yoga
+197096,other,,0,,0,0,,Japanese-Inspired Yoga
+197097,other,,0,,0,0,,Japanese-Inspired Yoga
+197098,other,,0,,0,0,,Japanese-Inspired Yoga
+197099,other,,0,,0,0,,Japanese Tea Ceremony
+197100,other,,0,,0,0,,Japanese Tea Ceremony
+197101,other,,0,,0,0,,Japanese Tea Ceremony
+197102,other,,0,,0,0,,Japanese Tea Ceremony
+197103,other,,0,,0,0,,Japanese Tea Ceremony
+197104,other,,0,,0,0,,Japanese Tea Ceremony
+198026,other,,0,,0,0,,Rogue Workshop: transforming your rage into action
+191563,other,equity,0.562,design,0.367,0.195,,Closing Plenary
+191562,other,hcc,0.575,ai,0.232,0.343,,Opening Plenary
+900010,panels,,0,,0,0,,Null Fields Session
+189826,panels,methods,0.486,hcc,0.449,0.037,,Bridging Gaps in HCI
+900011,panels,ucd,0.405,cognition,0.329,0.076,,[CANCELLED] Withdrawn Talk Session
+900002,panels,intelligent,0.407,spatial,0.321,0.086,,Long Abstract Test Session
+900012,panels,social,0.497,ucd,0.353,0.144,,Relocated Session
+189838,panels,methods,0.67,access,0.325,0.345,,Barriers to Implementation of Accessibility Research in Industry Practice – and Vice Versa
+900008,panels,methods,0.686,design,0.306,0.38,,07:00 Early Session
+900009,panels,creative,0.683,social,0.222,0.461,,Midnight-Crossing Demo Session
+189839,panels,design,0.735,methods,0.228,0.507,,Regenerative Material Ecologies in HCI
+900003,panels,social,0.735,physical,0.148,0.587,,Short Abstract Test Session
+900013,panels,creative,0.728,ucd,0.139,0.589,,Rescheduled Twice Session
+900000,panels,intelligent,0.786,cscw,0.154,0.632,,Massive Collaboration Showcase
+900004,panels,creative,0.822,design,0.166,0.656,,Markup & Escaping Stress Test
+900001,panels,health,0.855,sensing,0.139,0.716,,国際化 Internationalization & Text Rendering Session
+900007,panels,social,0.926,cognition,0.048,0.878,,Double-Booked Session B
+900005,panels,physical,0.951,,0,0.951,,TBA Room Panel
+900006,panels,social,0.952,,0,0.952,,Double-Booked Session A
+189840,panels,health,0.993,,0,0.993,,Technoskepticism or Justified Caution?
+189828,panels,ai,0.996,,0,0.996,,Forging an HCI Research Agenda with Artists Impacted by Generative AI
+189772,panels,design,0.997,,0,0.997,,Beyond Deficit-Based Design
+189841,panels,methods,0.998,,0,0.998,,The Churns and Turns of HCI
+189837,panels,ai,0.999,,0,0.999,,Human Subjects Research in the Age of Generative AI
+195024,papers,health,0.143,spatial,0.142,0,,Crowdsourcing and Tech in the Wild
+195072,papers,ar,0.143,intelligent,0.141,0.001,,Innovations in Interaction Design
+189944,papers,health,0.302,social,0.3,0.002,,Vulnerable Populations
+195124,papers,cscw,0.187,sensing,0.185,0.002,,Social Good
+194996,papers,learning,0.389,ai,0.386,0.004,,AI in the Classroom
+195052,papers,embodied,0.148,hcc,0.142,0.006,,Expressive Machines
+195056,papers,physical,0.137,cognition,0.131,0.006,,Game Experience
+195007,papers,access,0.166,methods,0.159,0.007,,Fostering Broad Engagement
+195002,papers,cscw,0.23,health,0.22,0.01,,Agent Design
+195142,papers,design,0.285,health,0.273,0.011,,Technology-Facilitated Family Interaction
+196451,papers,design,0.241,social,0.23,0.011,,"Design for People, Design with People"
+195082,papers,design,0.208,ai,0.196,0.012,,Language Matters
+194988,papers,ai,0.483,methods,0.47,0.013,,Design Beyond
+195147,papers,intelligent,0.179,cscw,0.166,0.014,,Understanding and Working with Algorithms
+191354,papers,health,0.269,access,0.25,0.018,,Different Perspectives and Responsibility
+195102,papers,vr,0.168,spatial,0.15,0.018,,Non-Verbal Communications
+195077,papers,vr,0.188,haptic,0.169,0.019,,Interactions for Walking and Driving
+195128,papers,ar,0.183,spatial,0.164,0.019,,Spatial Interactions
+190000,papers,cscw,0.246,vr,0.226,0.02,,Physical and Tangible
+195131,papers,multimodal,0.248,methods,0.227,0.02,,Stereotypes and Gender
+195098,papers,multimodal,0.258,access,0.235,0.023,,Multimodal Interaction
+195014,papers,ai,0.287,design,0.263,0.024,,Classroom Technology
+195132,papers,ai,0.284,intelligent,0.26,0.024,,Storytelling and Sense-Making
+194992,papers,ai,0.229,design,0.203,0.026,,"Systems, Power, and Digital Realities"
+195092,papers,hcc,0.248,cognition,0.222,0.026,,Mental and Emotional Wellbeing
+194989,papers,methods,0.312,design,0.282,0.03,,Looking Back and Looking Forward
+195071,papers,ai,0.21,access,0.181,0.03,,Societal Perspectives
+195152,papers,vr,0.307,cognition,0.276,0.031,,Virtual Presence and Awareness
+195021,papers,creative,0.333,ai,0.3,0.033,,Creative Tools
+195129,papers,vr,0.268,ai,0.234,0.034,,Spirituality and Legacies
+195039,papers,design,0.208,social,0.172,0.036,,Digital Matters
+195069,papers,ai,0.235,access,0.196,0.04,,Communication and Support
+191343,papers,access,0.184,ai,0.142,0.042,,Different Perspectives and Broad Engagement
+195033,papers,design,0.228,access,0.184,0.044,,Design for Different User Needs
+195027,papers,vis,0.328,methods,0.283,0.045,,Data Interpretation and Storytelling
+195100,papers,design,0.443,methods,0.398,0.045,,Nature
+195123,papers,sensing,0.335,privacy,0.291,0.045,,Smart Home and Buildings
+195127,papers,social,0.249,equity,0.203,0.045,,Social Media and Society
+195073,papers,ai,0.279,methods,0.234,0.046,,Innovative Learning Apporaches
+195075,papers,embodied,0.234,hcc,0.188,0.046,,Interacting with Robots
+195083,papers,ai,0.345,creative,0.299,0.046,,"Learning, Creating, and Understanding Art"
+195106,papers,ai,0.249,social,0.204,0.046,,Perception of Systems
+195008,papers,social,0.268,health,0.22,0.048,,Better Work and Career
+194991,papers,design,0.409,methods,0.359,0.049,,More than Human and More
+195074,papers,ar,0.237,vr,0.187,0.05,,Innovative Training Technologies
+195101,papers,design,0.235,equity,0.183,0.052,,Neurological Considerations
+195009,papers,social,0.273,privacy,0.22,0.053,,Bias and Identity
+195064,papers,intelligent,0.224,privacy,0.168,0.056,,High-Stake Situations
+195161,papers,input,0.278,ar,0.22,0.057,,XR
+195110,papers,intelligent,0.246,physical,0.183,0.063,,Playing with Data
+195085,papers,design,0.327,health,0.262,0.065,,Living with Dementia or Visual Impairments
+195108,papers,privacy,0.222,design,0.157,0.065,,Personal Data and Ethical Design
+195013,papers,social,0.306,cognition,0.24,0.066,,Children and Youth
+195109,papers,social,0.395,design,0.329,0.066,,Platforms and Communities
+195136,papers,cognition,0.244,social,0.177,0.067,,Technologies for Elderly
+195162,papers,access,0.378,ar,0.311,0.067,,XR for Different User Needs
+195005,papers,ar,0.281,spatial,0.213,0.068,,Automated Vehicles and XR
+195121,papers,haptic,0.383,sensing,0.315,0.068,,Sensing and Haptics
+195070,papers,social,0.3,access,0.228,0.072,,Technology for People
+195115,papers,creative,0.359,ai,0.285,0.074,,Programming and Interaction
+195087,papers,creative,0.273,design,0.197,0.076,,Malleable and Adaptive Interface
+195103,papers,intelligent,0.331,ai,0.255,0.076,,Optimization with/for AI
+195018,papers,ai,0.266,design,0.186,0.08,,Communication and Socialization
+191702,papers,haptic,0.28,cognition,0.198,0.082,,Decision-Making and Motivation
+195045,papers,health,0.279,ai,0.194,0.084,,Emotion and Behavior Change
+195114,papers,design,0.373,creative,0.289,0.084,,Exploring Physical and Digital Product Design
+191355,papers,ai,0.257,embodied,0.172,0.085,,Robot and Agent
+191703,papers,physical,0.312,creative,0.225,0.086,,"Design, Fabrication, Interaction Techniques"
+195079,papers,ar,0.249,learning,0.161,0.088,,Interfaces and Interactions for XR
+195107,papers,ai,0.252,methods,0.164,0.088,,Personal Data and Decision-Making
+196426,papers,health,0.231,ai,0.142,0.09,,Digital Health and Social Goods
+191345,papers,ai,0.236,methods,0.145,0.091,,"Learning and Inspiring, Safety and Security"
+195068,papers,ar,0.309,vr,0.213,0.096,,Immersive Touch and Gesture Interaction
+195067,papers,intelligent,0.286,design,0.188,0.098,,Image and AI
+195090,papers,cscw,0.274,social,0.175,0.099,,Meeting and Collaboration
+195042,papers,health,0.339,methods,0.237,0.101,,Eating and Digital Health
+195001,papers,intelligent,0.295,learning,0.193,0.102,,Advances in Programming and Software Development
+195012,papers,privacy,0.331,methods,0.229,0.102,,CS Education and Security
+195034,papers,access,0.267,equity,0.165,0.103,,Designs for Aging and Accessibility
+197232,papers,ai,0.351,methods,0.248,0.103,,Narratives and AI Support
+195112,papers,privacy,0.306,spatial,0.2,0.106,,Privacy and Safety
+195023,papers,ai,0.366,design,0.258,0.107,,Critics on AI
+195053,papers,creative,0.481,sensing,0.371,0.11,,Fabrication Techniques
+195099,papers,ai,0.257,creative,0.146,0.11,,Music
+195105,papers,vr,0.382,haptic,0.271,0.111,,Perception in VR
+195116,papers,creative,0.42,ai,0.307,0.113,,Programming and Software Use
+195038,papers,ai,0.251,ar,0.137,0.114,,Digital Health for Different User Needs
+195096,papers,haptic,0.264,creative,0.15,0.114,,Design for Physical Interactions
+195016,papers,ai,0.337,creative,0.22,0.116,,Coding and Development
+195160,papers,ai,0.378,social,0.262,0.116,,Writing Support and Content Moderation
+194990,papers,design,0.404,ai,0.284,0.12,,Artistic View
+189998,papers,design,0.376,methods,0.255,0.121,,Education
+195094,papers,hcc,0.322,physical,0.201,0.121,,Mobile Robots
+191127,papers,design,0.344,methods,0.221,0.122,,"Designing, Making, Exploring"
+195156,papers,multimodal,0.318,creative,0.195,0.124,,Well-being and Data Tracking
+195093,papers,input,0.355,physical,0.23,0.125,,Mobile Input
+195006,papers,spatial,0.427,ai,0.299,0.128,,Autonomus Vehicle
+195037,papers,ai,0.339,health,0.211,0.128,,Digital Health and Well-being
+191347,papers,social,0.31,ai,0.176,0.134,,Online Media and Agents
+195113,papers,privacy,0.278,social,0.141,0.137,,Privacy and Security
+195089,papers,health,0.354,ar,0.217,0.138,,Medical Contexts
+191350,papers,access,0.361,ai,0.218,0.143,,Technology and Society
+195091,papers,health,0.39,vr,0.245,0.145,,Mental Well-being
+195159,papers,cognition,0.311,cscw,0.167,0.145,,Workplace Interactions and Wellbeing
+191701,papers,ai,0.423,cscw,0.277,0.147,,Communication and Collaboration with Human and Agent
+191344,papers,creative,0.277,gaze,0.128,0.149,,"Perception, Input and Modeling"
+195153,papers,vr,0.355,ar,0.206,0.149,,Virtual and Mixed Reality Interaction
+195141,papers,ai,0.389,methods,0.237,0.152,,Technology in Education and Academic Practice
+195134,papers,ai,0.428,methods,0.276,0.153,,Tech and AI Literacy
+195146,papers,ai,0.29,design,0.133,0.157,,UI/UX Design
+195032,papers,creative,0.421,design,0.259,0.162,,Design Thinking
+195040,papers,ai,0.372,vr,0.206,0.166,,Digital Storytelling
+195259,papers,social,0.332,haptic,0.166,0.166,,From Individual to Society
+195165,papers,social,0.42,creative,0.25,0.17,,XR and Virtual Characteristics
+191353,papers,design,0.325,methods,0.153,0.172,,Design
+195025,papers,design,0.333,access,0.161,0.172,,Cultures and Languages
+195004,papers,access,0.296,spatial,0.122,0.175,,Auditory UI
+195088,papers,social,0.308,ai,0.126,0.182,,Mediated Social Interactions
+195122,papers,ai,0.349,methods,0.159,0.189,,Shaping Cognitive Processes
+195011,papers,design,0.422,health,0.232,0.19,,Body and Technology
+191356,papers,privacy,0.336,creative,0.145,0.191,,"Security and Safety, Technology and Society"
+195095,papers,design,0.456,methods,0.265,0.191,,More Than Human 2
+195138,papers,health,0.373,social,0.18,0.193,,Technologies for Sustainable Development
+195137,papers,social,0.446,health,0.253,0.194,,Technologies for Parental Engagement
+195118,papers,ai,0.503,intelligent,0.307,0.196,,Recommendation and Personalization
+195140,papers,ai,0.366,design,0.167,0.199,,Technology in Education
+189999,papers,methods,0.369,ucd,0.165,0.204,,Methodology
+195151,papers,ai,0.347,social,0.143,0.204,,Video Making
+191704,papers,design,0.395,ai,0.19,0.205,,Designing with Different Users
+195049,papers,design,0.432,methods,0.217,0.215,,Ethics and Empowerment
+195084,papers,equity,0.444,design,0.226,0.218,,Lifetime Digital Health
+195048,papers,design,0.555,methods,0.335,0.219,,Ethical Considerations
+195047,papers,vis,0.401,intelligent,0.18,0.221,,Engaging with Data
+195050,papers,ai,0.413,social,0.19,0.223,,Experience Together
+194999,papers,vr,0.534,social,0.307,0.226,,"AR, VR, and Social VR"
+195026,papers,ucd,0.468,social,0.242,0.226,,Dark Patterns and Content Moderation
+195111,papers,gaze,0.416,embodied,0.187,0.229,,Pointing and Selection
+189997,papers,ai,0.475,methods,0.243,0.232,,Decision Making
+195076,papers,input,0.37,haptic,0.135,0.235,,Interaction Techniques
+191126,papers,ai,0.487,health,0.249,0.238,,Lessons Learned from Real Experience
+195017,papers,ai,0.405,social,0.167,0.238,,Communication and Social Interaction
+191346,papers,health,0.407,social,0.166,0.241,,Health and Expression Support
+195130,papers,ai,0.413,learning,0.169,0.245,,Sports
+195059,papers,methods,0.425,design,0.179,0.246,,HCI Methods
+195133,papers,design,0.409,hcc,0.162,0.247,,"Sustainable Individual, Society, and Environment"
+191708,papers,social,0.499,access,0.249,0.25,,Online Media and Community
+191709,papers,social,0.456,vis,0.195,0.261,,"Social Media, Online Community, Sensemaking"
+195135,papers,ai,0.429,health,0.166,0.263,,Technologies for Decision Making
+195058,papers,cognition,0.481,methods,0.217,0.264,,HCI Method Considerations
+195086,papers,vis,0.481,methods,0.214,0.267,,Make it Visible
+195163,papers,ar,0.396,vr,0.128,0.268,,XR Experience
+195057,papers,learning,0.425,social,0.143,0.283,,Games
+195139,papers,creative,0.39,ar,0.106,0.285,,Technology for Artistic Expression
+194993,papers,design,0.465,health,0.177,0.288,,Well-being and Well-dying
+195143,papers,input,0.494,ai,0.205,0.288,,Text Entry
+195126,papers,social,0.488,cognition,0.18,0.308,,Social Media and Online Influence
+195015,papers,ai,0.587,creative,0.275,0.312,,Co-ideation
+191705,papers,methods,0.465,design,0.143,0.322,,"Methods, Theories, HCI Practices"
+195063,papers,health,0.507,social,0.175,0.332,,Health and Well-being
+195062,papers,haptic,0.476,sensing,0.143,0.333,,Haptic Technology
+195125,papers,social,0.568,methods,0.231,0.337,,Social Media
+195060,papers,design,0.486,ai,0.147,0.339,,HCI Methods and Practices
+195078,papers,vis,0.515,design,0.174,0.341,,Interactive Data Visualization
+195149,papers,vr,0.534,social,0.175,0.358,,VR Experiences
+194995,papers,ai,0.499,social,0.139,0.36,,AI Ethics and Concerns
+195148,papers,ai,0.5,hcc,0.139,0.361,,Using AI or Not
+195081,papers,ai,0.57,health,0.199,0.371,,LLM for Health
+195117,papers,creative,0.541,hcc,0.164,0.378,,Prototyping and Sustainable Development
+195144,papers,privacy,0.525,vis,0.137,0.388,,Trust Uncertainty and Security
+195030,papers,ai,0.525,vis,0.126,0.399,,Decision Making and Analysis
+195066,papers,ai,0.496,equity,0.09,0.405,,Human-Agent Interaction
+195044,papers,vr,0.54,access,0.134,0.406,,Embodiment and Immersion
+195035,papers,access,0.529,equity,0.12,0.408,,Designs for Blind and Low Vision People
+191706,papers,privacy,0.555,methods,0.143,0.412,,"Information Integrity, Privacy, Security"
+195022,papers,ai,0.553,vr,0.129,0.424,,Creativity Support
+195041,papers,sensing,0.629,input,0.199,0.43,,Earable and Hearable
+195080,papers,ai,0.62,intelligent,0.165,0.455,,Knowledge Work
+195097,papers,gaze,0.611,physical,0.143,0.469,,Moving and Looking
+191342,papers,vis,0.565,cognition,0.09,0.475,,Visualization and Language Communication
+191707,papers,design,0.618,creative,0.14,0.477,,More Than Human 1
+195010,papers,sensing,0.623,input,0.13,0.493,,Biosensing for Interactions
+195054,papers,creative,0.615,intelligent,0.118,0.498,,Fabrication and Interaction Tools
+195104,papers,design,0.643,intelligent,0.142,0.5,,Participatory Design and Applications
+194998,papers,ar,0.622,ai,0.115,0.507,,AR Interaction
+195119,papers,privacy,0.672,ai,0.157,0.515,,Risk and Privacy
+195029,papers,ai,0.683,privacy,0.165,0.519,,DeIving into LLMs
+194997,papers,ai,0.725,creative,0.206,0.52,,AI-Assisted Creativity
+195065,papers,ai,0.67,design,0.141,0.529,,Human-AI Collaboration
+195157,papers,health,0.654,hcc,0.104,0.55,,Well-being and Tracking
+195164,papers,ar,0.744,vr,0.166,0.577,,XR Interaction
+194994,papers,creative,0.745,spatial,0.166,0.58,,3D Design and Fabrication
+195000,papers,access,0.742,ai,0.146,0.595,,Accessibility 2
+195003,papers,access,0.669,health,0.073,0.596,,Assistive Technologies
+195120,papers,privacy,0.712,methods,0.115,0.596,,Security in HCI
+195154,papers,access,0.734,ai,0.137,0.597,,Vision Accessibility
+195051,papers,ai,0.724,ar,0.122,0.602,,Explainable AI
+195055,papers,methods,0.75,design,0.126,0.624,,Future of HCI and Research Practices
+195150,papers,haptic,0.739,multimodal,0.108,0.631,,Vibration Vibes
+195020,papers,ai,0.767,social,0.126,0.642,,Conversations with AI
+195031,papers,ai,0.794,health,0.141,0.653,,Decision Making with AI
+195145,papers,ai,0.796,privacy,0.137,0.659,,Trust and Responsibility in AI
+195028,papers,privacy,0.812,design,0.152,0.66,,Data Privacy and Ethics
+197231,papers,ai,0.74,intelligent,0.08,0.66,,Working with AI
+195043,papers,embodied,0.809,physical,0.142,0.668,,Embodied Stimulation
+190001,papers,ai,0.774,intelligent,0.1,0.674,,With AI
+195019,papers,social,0.778,access,0.069,0.709,,Content Moderation
+195061,papers,haptic,0.812,cognition,0.071,0.741,,Haptic Interactions
+189996,papers,access,0.853,methods,0.109,0.744,,Accessibility
+195155,papers,vis,0.816,gaze,0.069,0.747,,Visualization
+195158,papers,ai,0.892,privacy,0.027,0.865,,Working with AI (or not)
+195046,papers,privacy,0.935,cognition,0.027,0.908,,Engaging Users for Security and Privacy
+195036,papers,creative,0.969,physical,0.02,0.949,,Digital Fabrication
+191712,plenary,,0,,0,0,,SIGCHI Lifetime Research Award
+191713,plenary,,0,,0,0,,SIGCHI Outstanding Dissertation Award
+191714,plenary,,0,,0,0,,SIGCHI Lifetime Service Award Panel
+191717,plenary,,0,,0,0,,SIGCHI Societal Impact Award
+191718,plenary,,0,,0,0,,SIGCHI Academy Panel
+196435,plenary,,0,,0,0,,Invited Talks by Recruit and NTT
+196436,plenary,,0,,0,0,,Invited Talk by Toyota Research Institute: Human Centered AI Research at Toyota Research Institute
+196437,plenary,,0,,0,0,,Invited Talk by Mercari R4D: HCI and Accessibility for e-commerce
+196438,plenary,,0,,0,0,,Invited Talks by H2L and Fairy Devices
+196439,plenary,,0,,0,0,,Invited Talk by Apple: From Researcher to Manager: Career Journeys about the transition into a leadership role.
+196434,plenary,ar,0.697,ai,0.175,0.522,,Invited Talk by Google: Interactive Perception & Graphics for a Universally Accessible Extended Reality
+190157,workshops,methods,0.366,social,0.355,0.011,,WS21: News Futures: (Re-)Designing Socio-technical Systems for News Production and Consumption
+190161,workshops,methods,0.366,social,0.355,0.011,,WS21: News Futures: (Re-)Designing Socio-technical Systems for News Production and Consumption
+190162,workshops,methods,0.366,social,0.355,0.011,,WS21: News Futures: (Re-)Designing Socio-technical Systems for News Production and Consumption
+190163,workshops,methods,0.366,social,0.355,0.011,,WS21: News Futures: (Re-)Designing Socio-technical Systems for News Production and Consumption
+190143,workshops,vr,0.443,design,0.426,0.017,,WS18: The Third Workshop on Building an Inclusive and Accessible Metaverse for All
+190147,workshops,vr,0.443,design,0.426,0.017,,WS18: The Third Workshop on Building an Inclusive and Accessible Metaverse for All
+190148,workshops,vr,0.443,design,0.426,0.017,,WS18: The Third Workshop on Building an Inclusive and Accessible Metaverse for All
+190149,workshops,vr,0.443,design,0.426,0.017,,WS18: The Third Workshop on Building an Inclusive and Accessible Metaverse for All
+190230,workshops,methods,0.391,creative,0.345,0.046,,WS16: Bridging HCI and Industrial Manufacturing
+190233,workshops,methods,0.391,creative,0.345,0.046,,WS16: Bridging HCI and Industrial Manufacturing
+191333,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+191334,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+191335,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+191336,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+191337,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+191338,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+191340,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+191341,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium
+195905,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium Posters
+195906,workshops,ai,0.194,health,0.139,0.055,,In Person Doctoral Consortium Posters
+190216,workshops,methods,0.523,design,0.397,0.126,,WS39: HCI Across Borders: Building a Collective Vision for the Future
+190220,workshops,methods,0.523,design,0.397,0.126,,WS39: HCI Across Borders: Building a Collective Vision for the Future
+190221,workshops,methods,0.523,design,0.397,0.126,,WS39: HCI Across Borders: Building a Collective Vision for the Future
+190222,workshops,methods,0.523,design,0.397,0.126,,WS39: HCI Across Borders: Building a Collective Vision for the Future
+190016,workshops,intelligent,0.544,cscw,0.394,0.15,,Bringing a Coaching Mindset to Supervision and Leadership
+190048,workshops,ai,0.586,methods,0.408,0.178,,How to Write Higher-Quality CHI Papers (with AI Research Tools)
+190051,workshops,ai,0.586,methods,0.408,0.178,,How to Write Higher-Quality CHI Papers (with AI Research Tools)
+190052,workshops,ai,0.586,methods,0.408,0.178,,How to Write Higher-Quality CHI Papers (with AI Research Tools)
+195174,workshops,ai,0.414,learning,0.156,0.259,,Remote Doctoral Consortium
+190101,workshops,methods,0.57,vr,0.261,0.309,,WS07: Beyond Glasses: Future Directions for XR Interactions within the Physical World
+190105,workshops,methods,0.57,vr,0.261,0.309,,WS07: Beyond Glasses: Future Directions for XR Interactions within the Physical World
+190106,workshops,methods,0.57,vr,0.261,0.309,,WS07: Beyond Glasses: Future Directions for XR Interactions within the Physical World
+190107,workshops,methods,0.57,vr,0.261,0.309,,WS07: Beyond Glasses: Future Directions for XR Interactions within the Physical World
+190312,workshops,creative,0.545,design,0.228,0.317,,"WS24: Designing and Developing User Interfaces with AI: Advancing Tools, Workflows, and Practices"
+190316,workshops,creative,0.545,design,0.228,0.317,,"WS24: Designing and Developing User Interfaces with AI: Advancing Tools, Workflows, and Practices"
+190317,workshops,creative,0.545,design,0.228,0.317,,"WS24: Designing and Developing User Interfaces with AI: Advancing Tools, Workflows, and Practices"
+190318,workshops,creative,0.545,design,0.228,0.317,,"WS24: Designing and Developing User Interfaces with AI: Advancing Tools, Workflows, and Practices"
+190150,workshops,design,0.591,hcc,0.243,0.348,,WS19: Advancing Post-growth HCI
+190154,workshops,design,0.591,hcc,0.243,0.348,,WS19: Advancing Post-growth HCI
+190155,workshops,design,0.591,hcc,0.243,0.348,,WS19: Advancing Post-growth HCI
+190156,workshops,design,0.591,hcc,0.243,0.348,,WS19: Advancing Post-growth HCI
+190326,workshops,design,0.593,embodied,0.245,0.348,,WS30: Walking the Future: Bridging Foot Augmentation into Next Steps of Human Augmentation
+190331,workshops,design,0.593,embodied,0.245,0.348,,WS30: Walking the Future: Bridging Foot Augmentation into Next Steps of Human Augmentation
+190332,workshops,design,0.593,embodied,0.245,0.348,,WS30: Walking the Future: Bridging Foot Augmentation into Next Steps of Human Augmentation
+190333,workshops,design,0.593,embodied,0.245,0.348,,WS30: Walking the Future: Bridging Foot Augmentation into Next Steps of Human Augmentation
+190283,workshops,design,0.685,privacy,0.285,0.4,,WS15: Grasping Data: Mapping Out HCI Methods for Children and Young People’s Interactions with their Personal Data
+190288,workshops,design,0.685,privacy,0.285,0.4,,WS15: Grasping Data: Mapping Out HCI Methods for Children and Young People’s Interactions with their Personal Data
+190289,workshops,design,0.685,privacy,0.285,0.4,,WS15: Grasping Data: Mapping Out HCI Methods for Children and Young People’s Interactions with their Personal Data
+190290,workshops,design,0.685,privacy,0.285,0.4,,WS15: Grasping Data: Mapping Out HCI Methods for Children and Young People’s Interactions with their Personal Data
+190179,workshops,sensing,0.651,creative,0.246,0.405,,"WS28: Gathering Textiles at CHI: Convening a Meeting to Share, Make, and Speculate"
+190183,workshops,sensing,0.651,creative,0.246,0.405,,"WS28: Gathering Textiles at CHI: Convening a Meeting to Share, Make, and Speculate"
+190084,workshops,ucd,0.657,methods,0.22,0.437,,[Remote] Running Online User Studies with the reVISit Framework
+191130,workshops,ucd,0.657,methods,0.22,0.437,,[Remote] Running Online User Studies with the reVISit Framework
+191131,workshops,ucd,0.657,methods,0.22,0.437,,[Remote] Running Online User Studies with the reVISit Framework
+190276,workshops,social,0.659,design,0.171,0.488,,WS14: Mobile Technology and Teens: Understanding the Changing Needs of Sociocultural and Technical Landscape
+190280,workshops,social,0.659,design,0.171,0.488,,WS14: Mobile Technology and Teens: Understanding the Changing Needs of Sociocultural and Technical Landscape
+190281,workshops,social,0.659,design,0.171,0.488,,WS14: Mobile Technology and Teens: Understanding the Changing Needs of Sociocultural and Technical Landscape
+190282,workshops,social,0.659,design,0.171,0.488,,WS14: Mobile Technology and Teens: Understanding the Changing Needs of Sociocultural and Technical Landscape
+190241,workshops,equity,0.673,design,0.172,0.501,,WS03: Future of Money and HCI
+190245,workshops,equity,0.673,design,0.172,0.501,,WS03: Future of Money and HCI
+190246,workshops,equity,0.673,design,0.172,0.501,,WS03: Future of Money and HCI
+190247,workshops,equity,0.673,design,0.172,0.501,,WS03: Future of Money and HCI
+190369,workshops,hcc,0.721,cognition,0.176,0.545,,"WS31: Affective interaction and affective computing - past, present and future"
+190371,workshops,hcc,0.721,cognition,0.176,0.545,,"WS31: Affective interaction and affective computing - past, present and future"
+190040,workshops,physical,0.77,input,0.213,0.557,,Interaction Techniques
+190042,workshops,physical,0.77,input,0.213,0.557,,Interaction Techniques
+190053,workshops,embodied,0.793,haptic,0.203,0.59,,"How to Design, Build, and Use Interactive Electrical Stimulation"
+190055,workshops,embodied,0.793,haptic,0.203,0.59,,"How to Design, Build, and Use Interactive Electrical Stimulation"
+190085,workshops,design,0.8,methods,0.197,0.603,,WS02: Body Politics: Unpacking Tensions and Future Perspectives for Body-Centric Design Research in HCI
+190089,workshops,design,0.8,methods,0.197,0.603,,WS02: Body Politics: Unpacking Tensions and Future Perspectives for Body-Centric Design Research in HCI
+190090,workshops,design,0.8,methods,0.197,0.603,,WS02: Body Politics: Unpacking Tensions and Future Perspectives for Body-Centric Design Research in HCI
+190091,workshops,design,0.8,methods,0.197,0.603,,WS02: Body Politics: Unpacking Tensions and Future Perspectives for Body-Centric Design Research in HCI
+190013,workshops,methods,0.76,hcc,0.122,0.638,,Comparative Structured Observation
+190341,workshops,ai,0.797,intelligent,0.115,0.682,,"WS34: Speech AI for All: Promoting Accessibility, Fairness, Inclusivity, and Equity"
+190345,workshops,ai,0.797,intelligent,0.115,0.682,,"WS34: Speech AI for All: Promoting Accessibility, Fairness, Inclusivity, and Equity"
+190346,workshops,ai,0.797,intelligent,0.115,0.682,,"WS34: Speech AI for All: Promoting Accessibility, Fairness, Inclusivity, and Equity"
+190347,workshops,ai,0.797,intelligent,0.115,0.682,,"WS34: Speech AI for All: Promoting Accessibility, Fairness, Inclusivity, and Equity"
+190223,workshops,access,0.849,design,0.137,0.712,,WS41: Access InContext: Futuring Accessible Prototyping Tools and Methods
+190227,workshops,access,0.849,design,0.137,0.712,,WS41: Access InContext: Futuring Accessible Prototyping Tools and Methods
+190228,workshops,access,0.849,design,0.137,0.712,,WS41: Access InContext: Futuring Accessible Prototyping Tools and Methods
+190229,workshops,access,0.849,design,0.137,0.712,,WS41: Access InContext: Futuring Accessible Prototyping Tools and Methods
+190172,workshops,ar,0.855,design,0.114,0.741,,"WS27: Purposeful XR: Affordances, Challenges, and Speculations for an Ethical Future"
+190176,workshops,ar,0.855,design,0.114,0.741,,"WS27: Purposeful XR: Affordances, Challenges, and Speculations for an Ethical Future"
+190177,workshops,ar,0.855,design,0.114,0.741,,"WS27: Purposeful XR: Affordances, Challenges, and Speculations for an Ethical Future"
+190178,workshops,ar,0.855,design,0.114,0.741,,"WS27: Purposeful XR: Affordances, Challenges, and Speculations for an Ethical Future"
+190305,workshops,sensing,0.862,creative,0.084,0.778,,WS23: Sensorimotor Devices: Coupling Sensing and Actuation to Augment Bodily Experience
+190309,workshops,sensing,0.862,creative,0.084,0.778,,WS23: Sensorimotor Devices: Coupling Sensing and Actuation to Augment Bodily Experience
+190310,workshops,sensing,0.862,creative,0.084,0.778,,WS23: Sensorimotor Devices: Coupling Sensing and Actuation to Augment Bodily Experience
+190311,workshops,sensing,0.862,creative,0.084,0.778,,WS23: Sensorimotor Devices: Coupling Sensing and Actuation to Augment Bodily Experience
+190164,workshops,design,0.88,hcc,0.094,0.786,,WS25: Weaving Indigeneity and Culture into the Fabric of HCI Futures
+190169,workshops,design,0.88,hcc,0.094,0.786,,WS25: Weaving Indigeneity and Culture into the Fabric of HCI Futures
+190170,workshops,design,0.88,hcc,0.094,0.786,,WS25: Weaving Indigeneity and Culture into the Fabric of HCI Futures
+190171,workshops,design,0.88,hcc,0.094,0.786,,WS25: Weaving Indigeneity and Culture into the Fabric of HCI Futures
+190082,workshops,ai,0.89,ucd,0.103,0.787,,UX Research Meets AI
+190083,workshops,ai,0.89,ucd,0.103,0.787,,UX Research Meets AI
+190255,workshops,health,0.9,methods,0.066,0.834,,WS06: Envisioning the Future of Interactive Health
+190259,workshops,health,0.9,methods,0.066,0.834,,WS06: Envisioning the Future of Interactive Health
+190260,workshops,health,0.9,methods,0.066,0.834,,WS06: Envisioning the Future of Interactive Health
+190261,workshops,health,0.9,methods,0.066,0.834,,WS06: Envisioning the Future of Interactive Health
+190355,workshops,equity,0.894,health,0.055,0.839,,WS38: Technology Mediated Caregiving For Older Adults Aging in Place
+190359,workshops,equity,0.894,health,0.055,0.839,,WS38: Technology Mediated Caregiving For Older Adults Aging in Place
+190360,workshops,equity,0.894,health,0.055,0.839,,WS38: Technology Mediated Caregiving For Older Adults Aging in Place
+190361,workshops,equity,0.894,health,0.055,0.839,,WS38: Technology Mediated Caregiving For Older Adults Aging in Place
+190334,workshops,health,0.909,design,0.06,0.849,,WS32: Maternal Machines: Imagining Experiences in Perinatal Care
+190338,workshops,health,0.909,design,0.06,0.849,,WS32: Maternal Machines: Imagining Experiences in Perinatal Care
+190339,workshops,health,0.909,design,0.06,0.849,,WS32: Maternal Machines: Imagining Experiences in Perinatal Care
+190340,workshops,health,0.909,design,0.06,0.849,,WS32: Maternal Machines: Imagining Experiences in Perinatal Care
+190362,workshops,ai,0.922,design,0.069,0.853,,WS40: Emerging Practices in Participatory AI Design in Public Sector Innovation
+190366,workshops,ai,0.922,design,0.069,0.853,,WS40: Emerging Practices in Participatory AI Design in Public Sector Innovation
+190367,workshops,ai,0.922,design,0.069,0.853,,WS40: Emerging Practices in Participatory AI Design in Public Sector Innovation
+190368,workshops,ai,0.922,design,0.069,0.853,,WS40: Emerging Practices in Participatory AI Design in Public Sector Innovation
+190019,workshops,ai,0.919,creative,0.065,0.854,,Design Thinking with Generative AI
+190057,workshops,ai,0.919,creative,0.065,0.854,,Design Thinking with Generative AI
+190291,workshops,ai,0.936,design,0.06,0.876,,WS20: Resisting AI Solutionism: Where Do We Go From Here?
+190295,workshops,ai,0.936,design,0.06,0.876,,WS20: Resisting AI Solutionism: Where Do We Go From Here?
+190296,workshops,ai,0.936,design,0.06,0.876,,WS20: Resisting AI Solutionism: Where Do We Go From Here?
+190297,workshops,ai,0.936,design,0.06,0.876,,WS20: Resisting AI Solutionism: Where Do We Go From Here?
+190186,workshops,ar,0.947,ai,0.052,0.895,,WS29: Everyday AR through AI-in-the-Loop
+190190,workshops,ar,0.947,ai,0.052,0.895,,WS29: Everyday AR through AI-in-the-Loop
+190191,workshops,ar,0.947,ai,0.052,0.895,,WS29: Everyday AR through AI-in-the-Loop
+190192,workshops,ar,0.947,ai,0.052,0.895,,WS29: Everyday AR through AI-in-the-Loop
+190298,workshops,ai,0.936,,0,0.936,,WS22: Generative AI and Accessibility Workshop: Surfacing Opportunities and Risks
+190302,workshops,ai,0.936,,0,0.936,,WS22: Generative AI and Accessibility Workshop: Surfacing Opportunities and Risks
+190303,workshops,ai,0.936,,0,0.936,,WS22: Generative AI and Accessibility Workshop: Surfacing Opportunities and Risks
+190304,workshops,ai,0.936,,0,0.936,,WS22: Generative AI and Accessibility Workshop: Surfacing Opportunities and Risks
+190064,workshops,methods,0.949,,0,0.949,,Empirical Research Methods for Human-Computer Interaction
+190066,workshops,methods,0.949,,0,0.949,,Empirical Research Methods for Human-Computer Interaction
+190078,workshops,cognition,0.952,,0,0.952,,Introduction to Computational Cognitive Modeling
+190080,workshops,cognition,0.952,,0,0.952,,Introduction to Computational Cognitive Modeling
+190058,workshops,design,0.956,,0,0.956,,Evaluating Interactive Technology with Children
+190060,workshops,design,0.956,,0,0.956,,Evaluating Interactive Technology with Children
+190069,workshops,design,0.961,,0,0.961,,Ethical Co-Development of AI Applications with Indigenous Communities
+190070,workshops,design,0.961,,0,0.961,,Ethical Co-Development of AI Applications with Indigenous Communities
+190072,workshops,ai,0.961,,0,0.961,,Multimodal AI for Human Sensing and Interaction
+190073,workshops,ai,0.961,,0,0.961,,Multimodal AI for Human Sensing and Interaction
+190061,workshops,methods,0.968,,0,0.968,,How to: Peer Review for CHI (and Beyond) 2025
+190063,workshops,methods,0.968,,0,0.968,,How to: Peer Review for CHI (and Beyond) 2025
+190200,workshops,design,0.971,,0,0.971,,WS36: Digital communication moving beyond human-centric replication
+190204,workshops,design,0.971,,0,0.971,,WS36: Digital communication moving beyond human-centric replication
+190205,workshops,design,0.971,,0,0.971,,WS36: Digital communication moving beyond human-centric replication
+190206,workshops,design,0.971,,0,0.971,,WS36: Digital communication moving beyond human-centric replication
+190248,workshops,ucd,0.978,,0,0.978,,WS04: Defining a UX Research Point of View (POV)
+190252,workshops,ucd,0.978,,0,0.978,,WS04: Defining a UX Research Point of View (POV)
+190253,workshops,ucd,0.978,,0,0.978,,WS04: Defining a UX Research Point of View (POV)
+190254,workshops,ucd,0.978,,0,0.978,,WS04: Defining a UX Research Point of View (POV)
+190029,workshops,methods,0.981,,0,0.981,,Research Methods for People in a Hurry
+190031,workshops,methods,0.981,,0,0.981,,Research Methods for People in a Hurry
+190262,workshops,design,0.982,,0,0.982,,WS08: How do design stories work? Exploring narrative forms of knowledge in HCI
+190266,workshops,design,0.982,,0,0.982,,WS08: How do design stories work? Exploring narrative forms of knowledge in HCI
+190267,workshops,design,0.982,,0,0.982,,WS08: How do design stories work? Exploring narrative forms of knowledge in HCI
+190268,workshops,design,0.982,,0,0.982,,WS08: How do design stories work? Exploring narrative forms of knowledge in HCI
+190122,workshops,ar,0.987,,0,0.987,,WS12: Scaling Distributed Collaboration in Mixed Reality
+190126,workshops,ar,0.987,,0,0.987,,WS12: Scaling Distributed Collaboration in Mixed Reality
+190127,workshops,ar,0.987,,0,0.987,,WS12: Scaling Distributed Collaboration in Mixed Reality
+190128,workshops,ar,0.987,,0,0.987,,WS12: Scaling Distributed Collaboration in Mixed Reality
+190193,workshops,ai,0.987,,0,0.987,,"WS33: Tools for Thought: Research and Design for Understanding, Protecting, and Augmenting Human Cognition with Generative AI"
+190197,workshops,ai,0.987,,0,0.987,,"WS33: Tools for Thought: Research and Design for Understanding, Protecting, and Augmenting Human Cognition with Generative AI"
+190198,workshops,ai,0.987,,0,0.987,,"WS33: Tools for Thought: Research and Design for Understanding, Protecting, and Augmenting Human Cognition with Generative AI"
+190199,workshops,ai,0.987,,0,0.987,,"WS33: Tools for Thought: Research and Design for Understanding, Protecting, and Augmenting Human Cognition with Generative AI"
+190037,workshops,multimodal,0.988,,0,0.988,,Conversational Voice Interfaces
+190039,workshops,multimodal,0.988,,0,0.988,,Conversational Voice Interfaces
+190136,workshops,ai,0.988,,0,0.988,,WS17: Human-Centered Evaluation and Auditing of Language Models
+190140,workshops,ai,0.988,,0,0.988,,WS17: Human-Centered Evaluation and Auditing of Language Models
+190141,workshops,ai,0.988,,0,0.988,,WS17: Human-Centered Evaluation and Auditing of Language Models
+190142,workshops,ai,0.988,,0,0.988,,WS17: Human-Centered Evaluation and Auditing of Language Models
+190129,workshops,methods,0.991,,0,0.991,,WS13: Meta-HCI: First Workshop on Meta-Research in HCI
+190133,workshops,methods,0.991,,0,0.991,,WS13: Meta-HCI: First Workshop on Meta-Research in HCI
+190134,workshops,methods,0.991,,0,0.991,,WS13: Meta-HCI: First Workshop on Meta-Research in HCI
+190135,workshops,methods,0.991,,0,0.991,,WS13: Meta-HCI: First Workshop on Meta-Research in HCI
+190207,workshops,vr,0.994,,0,0.994,,WS37: Developing Sociotechnical Solutions to Mitigate New Harms in Immersive and Embodied Virtual Spaces: A Workshop at CHI 2025
+190212,workshops,vr,0.994,,0,0.994,,WS37: Developing Sociotechnical Solutions to Mitigate New Harms in Immersive and Embodied Virtual Spaces: A Workshop at CHI 2025
+190214,workshops,vr,0.994,,0,0.994,,WS37: Developing Sociotechnical Solutions to Mitigate New Harms in Immersive and Embodied Virtual Spaces: A Workshop at CHI 2025
+190215,workshops,vr,0.994,,0,0.994,,WS37: Developing Sociotechnical Solutions to Mitigate New Harms in Immersive and Embodied Virtual Spaces: A Workshop at CHI 2025
+190348,workshops,ai,0.996,,0,0.996,,WS35: Sociotechnical AI Governance: Challenges and Opportunities for HCI
+190352,workshops,ai,0.996,,0,0.996,,WS35: Sociotechnical AI Governance: Challenges and Opportunities for HCI
+190353,workshops,ai,0.996,,0,0.996,,WS35: Sociotechnical AI Governance: Challenges and Opportunities for HCI
+190354,workshops,ai,0.996,,0,0.996,,WS35: Sociotechnical AI Governance: Challenges and Opportunities for HCI
+190092,workshops,ai,0.997,,0,0.997,,"WS05: New Frontiers of Human-centered Explainable AI (HCXAI): Participatory Civic AI, Benchmarking LLMs and Hallucinations for XAI, and Responsible AI Audits"
+190098,workshops,ai,0.997,,0,0.997,,"WS05: New Frontiers of Human-centered Explainable AI (HCXAI): Participatory Civic AI, Benchmarking LLMs and Hallucinations for XAI, and Responsible AI Audits"
+190099,workshops,ai,0.997,,0,0.997,,"WS05: New Frontiers of Human-centered Explainable AI (HCXAI): Participatory Civic AI, Benchmarking LLMs and Hallucinations for XAI, and Responsible AI Audits"
+190100,workshops,ai,0.997,,0,0.997,,"WS05: New Frontiers of Human-centered Explainable AI (HCXAI): Participatory Civic AI, Benchmarking LLMs and Hallucinations for XAI, and Responsible AI Audits"
+190234,workshops,design,0.997,,0,0.997,,"WS01: Research Products and Time: When, For How Long, And Then What?"
+190238,workshops,design,0.997,,0,0.997,,"WS01: Research Products and Time: When, For How Long, And Then What?"
+190239,workshops,design,0.997,,0,0.997,,"WS01: Research Products and Time: When, For How Long, And Then What?"
+190240,workshops,design,0.997,,0,0.997,,"WS01: Research Products and Time: When, For How Long, And Then What?"
+190319,workshops,ai,0.997,,0,0.997,,"WS26: Hybrid Automation Experiences – Communication, Coordination, and Collaboration within Human-AI Teams"
+190323,workshops,ai,0.997,,0,0.997,,"WS26: Hybrid Automation Experiences – Communication, Coordination, and Collaboration within Human-AI Teams"
+190324,workshops,ai,0.997,,0,0.997,,"WS26: Hybrid Automation Experiences – Communication, Coordination, and Collaboration within Human-AI Teams"
+190325,workshops,ai,0.997,,0,0.997,,"WS26: Hybrid Automation Experiences – Communication, Coordination, and Collaboration within Human-AI Teams"
+190108,workshops,ai,0.999,,0,0.999,,WS10: Human-AI Interaction for Augmented Reasoning: Improving Human Reflective and Critical Thinking with Artificial Intelligence
+190112,workshops,ai,0.999,,0,0.999,,WS10: Human-AI Interaction for Augmented Reasoning: Improving Human Reflective and Critical Thinking with Artificial Intelligence
+190113,workshops,ai,0.999,,0,0.999,,WS10: Human-AI Interaction for Augmented Reasoning: Improving Human Reflective and Critical Thinking with Artificial Intelligence
+190114,workshops,ai,0.999,,0,0.999,,WS10: Human-AI Interaction for Augmented Reasoning: Improving Human Reflective and Critical Thinking with Artificial Intelligence
+190115,workshops,ai,0.999,,0,0.999,,WS11: Augmented Educators and AI: Shaping the Future of Human-AI Collaboration in Learning
+190119,workshops,ai,0.999,,0,0.999,,WS11: Augmented Educators and AI: Shaping the Future of Human-AI Collaboration in Learning
+190120,workshops,ai,0.999,,0,0.999,,WS11: Augmented Educators and AI: Shaping the Future of Human-AI Collaboration in Learning
+190121,workshops,ai,0.999,,0,0.999,,WS11: Augmented Educators and AI: Shaping the Future of Human-AI Collaboration in Learning
+190269,workshops,ai,0.999,,0,0.999,,WS09: GenAICHI 2025: Generative AI and HCI at CHI 2025
+190273,workshops,ai,0.999,,0,0.999,,WS09: GenAICHI 2025: Generative AI and HCI at CHI 2025
+190274,workshops,ai,0.999,,0,0.999,,WS09: GenAICHI 2025: Generative AI and HCI at CHI 2025
+190275,workshops,ai,0.999,,0,0.999,,WS09: GenAICHI 2025: Generative AI and HCI at CHI 2025
+190075,workshops,sensing,1,,0,1,,Let's Get Psychophysiological
+190076,workshops,sensing,1,,0,1,,Let's Get Psychophysiological

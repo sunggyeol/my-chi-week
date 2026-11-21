@@ -1,0 +1,9 @@
+node_modules/
+data/raw/
+.DS_Store
+public/data/
+data/themes/chi2026-demo-review.csv
+.gstack/
+dist/
+docs/design/brand-src/
+.wrangler
