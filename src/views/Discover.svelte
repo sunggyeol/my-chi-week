@@ -17,6 +17,7 @@
   // svelte-ignore state_referenced_locally
   const known = user.interests.themes.filter((t) => ix.meta.themes.some((x) => x.id === t));
   // svelte-ignore state_referenced_locally
+  const hasTopics = $derived(user.interests.themes.filter((t) => ix.meta.themes.some((x) => x.id === t)).length >= 3);
   let editing = $state(known.length < 3); // no topics yet: ask first, even when coming from a Week slot
   let chosen = $state<string[]>([...known, ...user.interests.categories]);
   let keywordText = $state(user.keywords.join(', '));
@@ -106,7 +107,7 @@
         <p class="meta">Suggestions for your topics. Only what you add goes into your week. Talk times are estimates.</p>
         <p class="meta tabular" aria-live="polite">{blocks.length - open} of {blocks.length} times planned</p>
       </div>
-      <button type="button" class={known.length < 3 ? 'btn-primary' : 'btn-ghost'} onclick={() => (editing = true)}>{known.length < 3 ? 'Pick topics for suggestions' : 'Change topic preferences'}</button>
+      <button type="button" class={hasTopics ? 'btn-ghost' : 'btn-primary'} onclick={() => (editing = true)}>{hasTopics ? 'Change topic preferences' : 'Pick topics for suggestions'}</button>
     </div>
     {#key day}{#each blocks as b (b.id)}<DayBlock {ix} {top} block={b} {profile} onopentalk={openTalk} />{/each}{/key}
     <div class="flex flex-wrap items-center gap-2">
