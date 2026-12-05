@@ -3,7 +3,7 @@
 import { deflateSync, crc32 } from 'node:zlib';
 import { writeFileSync } from 'node:fs';
 
-const COLOURS: [number, number, number][] = [[0x00, 0x72, 0xb2], [0xe6, 0x9f, 0x00], [0x00, 0x9e, 0x73], [0x8c, 0x8c, 0x8c]];
+const COLOURS: [number, number, number][] = [[0x20, 0x67, 0xa4], [0xef, 0x74, 0x24], [0xe1, 0x7c, 0xab], [0xb3, 0xac, 0x9c]];
 // 22 blocks like CHI 2026: a plausible week. 0-2 = top topics, 3 = other, 4 = break, 5 = open.
 const PLAN = [0, 1, 0, 2, 4, 0, 3, 1, 0, 4, 2, 0, 1, 3, 0, 4, 2, 1, 0, 5, 2, 0];
 const BG: [number, number, number] = [0xff, 0xfd, 0xf8];
