@@ -1,0 +1,18 @@
+{
+  "name": "my-chi-week-demo",
+  "private": true,
+  "description": "Demo video pipeline: ElevenLabs narration, Playwright recording, Remotion composition. Not part of the app.",
+  "scripts": {
+    "voice": "python3 tts.py",
+    "record": "node record.cjs",
+    "render": "remotion render src/index.ts Demo out/my-chi-week-demo.mp4 --crf 23",
+    "all": "npm run voice && npm run record && npm run render"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "playwright": "^1.65.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548"
+  }
+}

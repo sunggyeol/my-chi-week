@@ -7,3 +7,7 @@ data/themes/chi2026-demo-review.csv
 dist/
 docs/design/brand-src/
 .wrangler
+demo/out/
+demo/public/*.wav
+demo/public/*.webm
+demo/public/*.json

@@ -1,0 +1,20 @@
+# One Playwright take of the deployed site (1600x900, fresh profile); each scene's actions run while its narration plays.
+# Words: narration.md. Actions: record.cjs. Look: src/Root.tsx (Remotion, 1920x1080, 30 fps).
+site: https://my-chi-week.my-chi-week.workers.dev
+scenes:
+  - { id: title, card: "My CHI Week", seconds: 4 }
+  - { id: motivation, actions: "empty week, slow scroll" }
+  - { id: discover-by-research-area, actions: "pick 3 areas, type keywords, point at technical report link" }
+  - { id: suggestions-you-can-trust, actions: "Discover Monday, grouped suggestions with area tags, show/hide all other sessions" }
+  - { id: talks-not-just-sessions, actions: "add two overlapping talks, point at Keep both, click Swap" }
+  - { id: your-week, actions: "filled week (filled in a hidden tab), open a block, tick I attended" }
+  - { id: recap-card, actions: "Recap tab, point at the dial" }
+  - { id: rewind, actions: "switch to My CHI rewind (6 talks pre-marked attended in the hidden tab)" }
+  - { id: share-on-linkedin, actions: "point at Save or share image, open alt text, point at Copy alt text" }
+  - { id: privacy, actions: "About, Privacy" }
+  - { id: closing, card: "site, repo, licence line", seconds: 4 }
+style:
+  cursor: dot with press feedback, injected in the demo browser only
+  transitions: 0.4 s fade in per scene, slow 3.5% zoom
+  captions: burned in, one sentence at a time; spoken text says "Kai" for CHI
+  voice: ElevenLabs Sarah, eleven_multilingual_v2, key from ~/.config/elevenlabs/key
