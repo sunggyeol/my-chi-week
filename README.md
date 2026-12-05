@@ -1,12 +1,15 @@
-# My CHI Week (unofficial)
+# My CHI Week
 
 A no-install web app that turns the CHI 2027 programme into a personal week calendar.
 It is an entry to the CHI 2027 Digital Experience Competition. See `docs/PRD.md`.
 
+- Live app: https://my-chi-week.my-chi-week.workers.dev
+- Walkthrough video (3 min): https://youtu.be/gLaRKWkJUaA
+
 Programme data © ACM CHI 2027, licensed under CC BY-NC-SA 4.0.
 
 ## What it does
-Swipe session cards to say what you like, see your week as one grid, bump phones (QR) to find sessions to attend together, and share a 1080 × 1080 recap card. No install, no account.
+Discover suggests talks for your research areas (tagged by a classifier trained on 30 years of CHI papers), day by day, with overlaps made clear. Your week shows what you added. After the conference, a recap card (plan or rewind of what you attended) is ready to share on LinkedIn with alt text. Compare plans face to face by QR. No install, no account.
 
 ## Data inventory
 
